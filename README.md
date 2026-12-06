@@ -1,6 +1,6 @@
 # Azel Keren Arce — Personal Portfolio
 
-A dark, editorial developer portfolio built with React and Vite using a Deep Black (`#020403`), Rich Espresso Brown (`#5F2E1B`), Dark Charcoal Teal (`#1A2324`), Soft Black (`#141413`), and Warm Ivory (`#F5F0E6`) palette.
+A personal portfolio showcasing my journey, skills, and projects as a Computer Science student and aspiring Software Developer. Built with React and Vite, featuring a modern dark editorial design, elegant typography, and a sophisticated espresso-inspired color palette.
 
 ## Quick Start
 
